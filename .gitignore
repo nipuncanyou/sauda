@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+.env*
+*.log
+.DS_Store
+test-results
+playwright-report
+
+art/**/.tmp/
+art/scenes3d/out/work/
+art/**/assets/
+__pycache__/
+packages/sim/failures/
+packages/sim/out/

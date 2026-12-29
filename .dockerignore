@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+.git
+art/scenes3d
+art/**/proof
+art/**/.tmp
+art/**/assets
+docs
+**/dist
+.env*

@@ -1,0 +1,4 @@
+{ "extends": "../../../../../tsconfig.json",
+  "compilerOptions": { "lib": ["ES2023", "DOM", "DOM.Iterable"], "types": ["vite/client"], "jsx": "react-jsx", "allowImportingTsExtensions": true, "exactOptionalPropertyTypes": false,
+    "paths": { "@sauda/contracts": ["../../../../../packages/contracts/src/index.ts"], "three": ["./node_modules/@types/three"], "three/examples/*": ["./node_modules/@types/three/examples/*"], "react": ["./node_modules/@types/react"], "react/jsx-runtime": ["./node_modules/@types/react/jsx-runtime.d.ts"] } },
+  "include": ["../*.ts", "../*.tsx", "*.ts", "*.tsx"] }

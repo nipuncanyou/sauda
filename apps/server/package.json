@@ -1,0 +1,27 @@
+{
+  "name": "@sauda/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "dev": "tsx watch src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "load": "tsx load/run.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@sauda/contracts": "workspace:*",
+    "@sauda/rules": "workspace:*",
+    "fastify": "5.12.10",
+    "socket.io": "4.8.4",
+    "tsx": "4.23.16",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "socket.io-client": "4.8.4",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

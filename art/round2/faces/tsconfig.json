@@ -1,0 +1,1 @@
+{ "extends": "../../../tsconfig.json", "compilerOptions": { "allowImportingTsExtensions": true, "types": [], "noUnusedLocals": true }, "include": ["*.ts"] }

@@ -1,0 +1,22 @@
+{
+  "name": "sauda",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "banned": "node scripts/check-banned.mjs",
+    "test": "pnpm banned && pnpm typecheck && vitest run",
+    "sim": "tsx packages/sim/src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "fast-check": "5.0.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@sauda/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "play": "node e2e/play.mjs"
+  },
+  "dependencies": {
+    "@sauda/contracts": "workspace:*",
+    "@sauda/rules": "workspace:*",
+    "framer-motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "socket.io-client": "4.8.4",
+    "three": "0.188.0",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "fake-indexeddb": "6.2.9",
+    "playwright": "1.49.1",
+    "vite": "8.4.6"
+  }
+}
